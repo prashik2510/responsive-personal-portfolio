@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">MyPortfolio</h2>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+            <ul id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Home -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p>Hello, I'm</p>
+
+            <h1>Prashik Patil</h1>
+
+            <h2>Frontend Developer</h2>
+
+            <p>
+                I create responsive and user-friendly websites
+                using modern web technologies.
+            </p>
+
+            <a href="#projects" class="btn">View My Projects</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+
+    <section id="about" class="section">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a passionate frontend developer and engineering graduate
+            interested in building responsive and interactive websites.
+            I enjoy working with HTML, CSS and JavaScript and continuously
+            improving my web development skills.
+        </p>
+
+    </section>
+
+
+    <!-- Skills -->
+
+    <section id="skills" class="section">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill">HTML5</div>
+            <div class="skill">CSS3</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Responsive Design</div>
+            <div class="skill">Git & GitHub</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+
+    <section id="projects" class="section">
+
+        <h2>My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+
+                <h3>To-Do List Web App</h3>
+
+                <p>
+                    A task management application built using
+                    HTML, CSS and JavaScript with Local Storage.
+                </p>
+
+                <a href=" https://prashik2510.github.io/todo-list-web-app/" target="_blank" class="project-btn">
+                    View Project
+                </a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Calculator Web App</h3>
+
+                <p>
+                    A responsive calculator application created
+                    using HTML, CSS and JavaScript.
+                </p>
+
+                <a href=" https://prashik2510.github.io/calculator-web-app/" target="_blank" class="project-btn">
+                    View Project
+                </a>
+
+            </div>
+
+
+            <div class="project-card">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A responsive portfolio website showcasing
+                    my skills and projects.
+                </p>
+
+                <a href=" https://prashik2510.github.io/personal-portfolio/" target="_blank" class="project-btn">
+                    View Project
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section id="contact" class="section">
+
+        <h2>Contact Me</h2>
+
+        <form onsubmit="submitForm(event)">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                id="message"
+                placeholder="Your Message"
+                rows="5"
+                required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 Prashik Patil. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
