@@ -12,66 +12,60 @@
 
 <body>
 
-    <!-- Navigation -->
+<!-- Navigation -->
 
-    <header>
-        <nav class="navbar">
+<header>
+    <nav class="navbar">
 
-            <h2 class="logo">MyPortfolio</h2>
+        <h2 class="logo">MyPortfolio</h2>
 
-            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
 
-            <ul id="navLinks">
+        <ul id="navLinks">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
-            </ul>
+        </ul>
 
-        </nav>
-    </header>
+    </nav>
+</header>
 
+<!-- Home -->
 
-    <!-- Home -->
+<section id="home" class="hero">
 
-    <section id="home" class="hero">
+    <div class="hero-content">
 
-        <div class="hero-content">
+        <p>Hello, I'm</p>
 
-            <p>Hello, I'm</p>
+        <h1>Prashik Patil</h1>
 
-            <h1>Prashik Patil</h1>
+        <h2>Frontend Developer</h2>
 
-            <h2>Frontend Developer</h2>
+        <p>
+            I build responsive and user-friendly web applications using HTML, CSS, JavaScript and Angular.
+        </p>
 
-            <p>
-                I create responsive and user-friendly websites
-                using modern web technologies.
-            </p>
+        <a href="#projects" class="btn">View My Projects</a>
 
-            <a href="#projects" class="btn">View My Projects</a>
+    </div>
+</section>
 
-        </div>
-
-    </section>
-
-
-    <!-- About -->
+<!-- About -->
 
     <section id="about" class="section">
 
         <h2>About Me</h2>
 
         <p>
-            I am a passionate frontend developer and engineering graduate
-            interested in building responsive and interactive websites.
-            I enjoy working with HTML, CSS and JavaScript and continuously
-            improving my web development skills.
+            I am an Electronics and Telecommunication Engineering graduate with an interest in frontend development. 
+            I enjoy building responsive and user-friendly websites using HTML, CSS, JavaScript and Angular. 
+            I am continuously learning and improving my skills by working on practical projects.
         </p>
 
     </section>
-
 
     <!-- Skills -->
 
@@ -84,13 +78,14 @@
             <div class="skill">HTML5</div>
             <div class="skill">CSS3</div>
             <div class="skill">JavaScript</div>
-            <div class="skill">Responsive Design</div>
+            <div class="skill">Angular</div>
+            <div class="skill">Typescript</div>
+            <div class="skill">Json Server</div>
             <div class="skill">Git & GitHub</div>
 
         </div>
 
     </section>
-
 
     <!-- Projects -->
 
@@ -114,25 +109,31 @@
                 </a>
 
             </div>
+           
+        <div class="project-card">
 
+            <h3>HR Management System</h3>
+            <p>
+                An employee management application built using Angular
+                with features to manage employees and leaves.
+            </p>
+            <p><strong>Technologies:</strong> Angular, TypeScript, JSON Server</p>
+            <a href="https://github.com/prashik2510/hr-management-system"
+            target="_blank">View Project</a>
+        </div>
 
-            <div class="project-card">
+        <div class="project-card">
+            <h3>Amazon Homepage Clone</h3>
+            <p>
+            A static Amazon homepage clone created to practice
+            website layouts and styling.
+            </p>
+            <p><strong>Technologies:</strong> HTML, CSS</p>
+            <a href="https://github.com/prashik2510/AmazonClone"
+            target="_blank">View Project</a>
+        </div>
 
-                <h3>Calculator Web App</h3>
-
-                <p>
-                    A responsive calculator application created
-                    using HTML, CSS and JavaScript.
-                </p>
-
-                <a href=" https://prashik2510.github.io/calculator-web-app/" target="_blank" class="project-btn">
-                    View Project
-                </a>
-
-            </div>
-
-
-            <div class="project-card">
+        <div class="project-card">
 
                 <h3>Personal Portfolio</h3>
 
@@ -151,8 +152,7 @@
 
     </section>
 
-
-    <!-- Contact -->
+<!-- Contact -->
 
     <section id="contact" class="section">
 
@@ -185,17 +185,24 @@
 
         </form>
 
+    <div class="social-links">
+
+    <a href="https://github.com/prashik2510"
+       target="_blank" rel="noopener noreferrer">GitHub</a>
+
+    <a href="https://www.linkedin.com/in/prashik-patil-2510p"
+       target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+
     </section>
 
-
-    <!-- Footer -->
+<!-- Footer -->
 
     <footer>
 
         <p>© 2026 Prashik Patil. All Rights Reserved.</p>
 
     </footer>
-
 
     <script src="script.js"></script>
 
